@@ -12,7 +12,7 @@ REM ===============================
 start cmd /k "ollama run mistral"
 
 REM ===============================
-REM Start AI Service (FastAPI)
+REM Start AI Service 
 REM ===============================
 start cmd /k "cd ai-service && venv\Scripts\activate && python main.py"
 
